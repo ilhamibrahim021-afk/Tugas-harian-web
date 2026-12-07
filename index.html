@@ -1,7 +1,11 @@
+
 <!DOCTYPE html>
 <html>
 <head>
     <title>Web Profil</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <style>
         body {
             font-family: Arial;
@@ -21,9 +25,15 @@
             padding: 10px;
         }
 
+        .menu ul {
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
         .menu ul li {
-            display: inline;
-            margin: 15px;
+            display: inline-block;
+            margin: 10px 15px;
         }
 
         .menu a {
@@ -42,11 +52,14 @@
             float: left;
             margin: 15px;
             border: 1px solid #ccc;
+            box-sizing: border-box;
         }
 
         .samping .profil {
             width: 120px;
             height: 120px;
+            object-fit: cover;
+            border-radius: 50%;
         }
 
         .samping h3 {
@@ -58,6 +71,7 @@
             padding: 15px;
             margin: 15px 15px 15px 30%;
             border: 1px solid #ccc;
+            box-sizing: border-box;
         }
 
         .kaki {
@@ -67,6 +81,56 @@
             padding: 10px;
             clear: both;
         }
+        
+        @media screen and (max-width: 768px) {
+
+            .samping {
+                width: auto;
+                float: none;
+                margin: 15px;
+            }
+
+            .tengah {
+                margin: 15px;
+            }
+
+        }
+
+        @media screen and (max-width: 480px) {
+
+            .kepala {
+                padding: 15px;
+            }
+
+            .kepala h1 {
+                font-size: 24px;
+            }
+
+            .menu ul li {
+                margin: 8px;
+            }
+
+            .menu a {
+                font-size: 14px;
+            }
+
+            .samping,
+            .tengah {
+                margin: 10px;
+                padding: 12px;
+            }
+
+            .samping .profil {
+                width: 100px;
+                height: 100px;
+            }
+
+            .kaki h3 {
+                font-size: 16px;
+            }
+
+        }
+
     </style>
 </head>
 
@@ -89,7 +153,7 @@
 
     <div class="samping">
         <h3>Tentang Penulis</h3>
-        <img src="./Profil.jpeg" class="profil" alt="Foto Profil">
+        <img src="image/Profil.jpeg" alt="foto profil" class="profil">
         <p>Nama saya Ilham, mahasiswa PTIK UM Kuningan.</p>
     </div>
 
@@ -114,4 +178,3 @@
 
 </body>
 </html>
-```
